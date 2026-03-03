@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimización de checkout mobile — JSRS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/main.js" defer></script>
+</head>
+
+<body>
+<header>
+  <div class="container-header">
+    <a href="../index.html" class="logo">JSRS</a>
+    <nav>
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <!-- Mobile Menu Navigation -->
+    <nav class="mobile-menu">
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <div class="lang-switch">
+      <span>ES</span>
+      <span>|</span>
+      <span>EN</span>
+    </div>
+    <button class="dark-toggle" aria-label="Toggle Dark Mode"><span class="material-icons">dark_mode</span></button>
+    <button class="menu-toggle" aria-label="Toggle Menu"><span class="material-icons">menu</span></button>
+  </div>
+</header>
+
+<div class="container">
+
+
+<section class="project-hero">
+
+<a href="../index.html" class="back-link">← Volver</a>
+
+<div class="project-header-grid">
+
+<div>
+<span class="project-meta">2024 — Growth, Mobile, E-commerce, A/B Testing</span>
+<h1>Optimización de checkout mobile</h1>
+<p class="project-subtitle">
+Incrementando conversión en e-commerce de moda
+</p>
+
+<div class="project-hero-image gradient-3"></div>
+</div>
+
+
+<aside class="project-summary">
+<h4>RESUMEN</h4>
+
+<div class="summary-item">
+<span>Rol</span>
+<strong>Senior Product Designer</strong>
+</div>
+
+<div class="summary-item">
+<span>Duración</span>
+<strong>3 meses</strong>
+</div>
+
+<div class="summary-item">
+<span>Equipo</span>
+<strong>1 PM, 1 Growth Designer, 4 Engineers, 1 Data Scientist</strong>
+</div>
+
+<div class="summary-item">
+<span>Herramientas</span>
+<strong>Figma · Hotjar · Google Optimize · Amplitude · UserTesting</strong>
+</div>
+
+<div class="summary-impact">
++28% en tasa de conversión mobile
+</div>
+
+</aside>
+
+</div>
+</section>
+
+
+
+<section class="project-content">
+
+<h2>Contexto</h2>
+<p>
+Un e-commerce de moda con 2M de usuarios mensuales tenía una conversión mobile del 1.8%,
+significativamente menor que desktop (3.4%). El 72% del tráfico era mobile pero solo generaba 45% del revenue.
+Análisis de Hotjar mostraba que usuarios abandonaban masivamente en el paso de pago (67% drop-off),
+especialmente en dispositivos Android.
+</p>
+
+
+
+<h2>Alcance</h2>
+<p>
+Rediseñar el flujo de checkout mobile (3 pasos: cart, shipping, payment)
+para reducir fricción y aumentar conversión.
+Incluía: investigación de comportamiento, análisis de session recordings,
+diseño de variantes para A/B testing,
+optimización de forms mobile,
+y estrategia de reducción de campos obligatorios.
+</p>
+
+
+
+<h2>Limitaciones</h2>
+<div class="project-warning">
+Integración compleja con 3 pasarelas de pago diferentes,
+imposibilidad de cambiar backend de inventario y logística,
+y necesidad de mantener pasarela actual para ciertos mercados.
+</div>
+
+
+
+<h2>Proceso</h2>
+
+<ol class="process-list">
+
+<li>
+<strong>Análisis de datos cuantitativos</strong>
+<p>
+67% abandonaban en payment,
+23% en shipping.
+Hotjar reveló que usuarios tardaban 8.3 segundos en completar inputs largos.
+</p>
+</li>
+
+<li>
+<strong>Research cualitativo</strong>
+<p>
+Test con 12 usuarios vía UserTesting.
+Insights clave: validación tardía,
+errores poco claros,
+y percepción de checkout “largo”.
+</p>
+</li>
+
+<li>
+<strong>Competitive benchmarking</strong>
+<p>
+Análisis de 15 e-commerces líderes (ASOS, Zara, Nike).
+Identifiqué patrones exitosos: express checkout,
+Apple Pay / Google Pay prominente,
+validación inline.
+</p>
+</li>
+
+<li>
+<strong>Diseño de variantes</strong>
+<p>
+3 variantes testeadas:
+(A) 1-step checkout,
+(B) 3 pasos optimizado,
+(C) 3 pasos + express checkout prioritario.
+</p>
+</li>
+
+<li>
+<strong>A/B Testing & Launch</strong>
+<p>
+Variante B ganó (+28% conversión).
+Lanzamiento 100% después de 2 semanas de validación estadística.
+</p>
+</li>
+
+</ol>
+
+
+
+<h2>Decisiones clave</h2>
+
+<div class="decision-grid">
+
+<div class="decision-card">
+<h4>Validación inline vs al submit</h4>
+<p>
+Errores mostrados en tiempo real redujeron fricción.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Sticky CTA con precio visible</h4>
+<p>
+Botón fijo con total visible aumentó claridad y confianza.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Autofill inteligente</h4>
+<p>
+Integración con APIs de autocompletado redujo tiempo de input.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Trust signals en payment</h4>
+<p>
+Sellos de seguridad y microcopys de protección aumentaron confianza.
+</p>
+</div>
+
+</div>
+
+
+
+<h2>Solución</h2>
+<p>
+Un checkout mobile optimizado de 3 pasos con forms inteligentes,
+validación inline,
+CTAs sticky,
+express checkout prominente,
+y reducción estratégica de campos.
+Cada paso con indicador de progreso y opción de guardar para después.
+</p>
+
+<div class="project-note">
+Sistema de diseño adaptado para checkout mobile:
+(1) inputs optimizados para touch,
+(2) estados de error accesibles,
+(3) jerarquía clara,
+(4) microinteracciones para feedback inmediato.
+</div>
+
+
+
+<h2>Resultados</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+<strong>+28%</strong>
+<span>Conversión mobile</span>
+</div>
+
+<div class="result-card">
+<strong>+€420K</strong>
+<span>Revenue mobile mensual</span>
+</div>
+
+<div class="result-card">
+<strong>-38%</strong>
+<span>Tiempo de checkout</span>
+</div>
+
+<div class="result-card">
+<strong>-61%</strong>
+<span>Errores de formulario</span>
+</div>
+
+</div>
+
+
+<p>
+El impacto fue inmediato y sostenido.
+En el primer mes post-lanzamiento,
+el revenue mobile aumentó €420K.
+CS reportó 45% menos consultas relacionadas con “pago no procesado”.
+</p>
+
+
+
+<h2>Aprendizajes</h2>
+<ul>
+<li>Mobile no es desktop pequeño.</li>
+<li>La fricción en checkout es acumulativa.</li>
+<li>Trust signals importan más en pantallas pequeñas.</li>
+<li>A/B testing riguroso supera intuición.</li>
+</ul>
+
+
+
+<h2>Siguientes pasos</h2>
+<p>
+Implementar checkout como guest sin forzar creación de cuenta,
+Buy Now Pay Later,
+social checkout,
+y recomendaciones inteligentes basadas en ML.
+</p>
+
+
+<a href="../index.html" class="btn-secondary">← Ver todos los proyectos</a>
+
+</section>
+
+
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <strong>JSRS</strong>
+      <p>Diseñado y desarrollado con atención al detalle</p>
+    </div>
+    <div>
+      <strong>NAVEGACIÓN</strong>
+      <p>Trabajo<br>Sobre mí<br>Contacto</p>
+    </div>
+    <div>
+      <strong>SÍGUEME</strong>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/juan-reyna-sanchez-/" target="_blank" rel="noopener">
+          <span class="material-icons">public</span>LinkedIn
+        </a>
+        <a href="mailto:juansereyna@hotmail.com">
+          <span class="material-icons">email</span>Email
+        </a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">
+          <span class="material-icons">code</span>GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

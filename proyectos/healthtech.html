@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal de pacientes en healthtech — JSRS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/main.js" defer></script>
+</head>
+
+<body>
+<header>
+  <div class="container-header">
+    <a href="../index.html" class="logo">JSRS</a>
+    <nav>
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <!-- Mobile Menu Navigation -->
+    <nav class="mobile-menu">
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <div class="lang-switch">
+      <span>ES</span>
+      <span>|</span>
+      <span>EN</span>
+    </div>
+    <button class="dark-toggle" aria-label="Toggle Dark Mode"><span class="material-icons">dark_mode</span></button>
+    <button class="menu-toggle" aria-label="Toggle Menu"><span class="material-icons">menu</span></button>
+  </div>
+</header>
+
+<div class="container">
+
+
+<section class="project-hero">
+
+<a href="../index.html" class="back-link">← Volver</a>
+
+<div class="project-header-grid">
+
+<div>
+<span class="project-meta">2023 — Research, Healthcare, Accessibility, Mobile</span>
+<h1>Portal de pacientes en healthtech</h1>
+<p class="project-subtitle">
+Empoderando pacientes con acceso a su información médica
+</p>
+
+<div class="project-hero-image gradient-4"></div>
+</div>
+
+
+<aside class="project-summary">
+<h4>RESUMEN</h4>
+
+<div class="summary-item">
+<span>Rol</span>
+<strong>Lead Product Designer</strong>
+</div>
+
+<div class="summary-item">
+<span>Duración</span>
+<strong>5 meses</strong>
+</div>
+
+<div class="summary-item">
+<span>Equipo</span>
+<strong>1 PM, 1 UX Researcher, 5 Engineers, 1 Clinical Advisor</strong>
+</div>
+
+<div class="summary-item">
+<span>Herramientas</span>
+<strong>Figma · Dovetail · Lookback · Axure · WAVE</strong>
+</div>
+
+<div class="summary-impact">
+89% de satisfacción de pacientes (NPS 72)
+</div>
+
+</aside>
+
+</div>
+</section>
+
+
+
+<section class="project-content">
+
+<h2>Contexto</h2>
+<p>
+Una plataforma de telemedicina quería lanzar un portal de pacientes donde
+usuarios pudieran acceder a su historial médico,
+resultados de laboratorio,
+y comunicarse con doctores.
+El desafío: los usuarios eran mayormente adultos mayores (65+ años)
+con baja alfabetización digital y condiciones médicas crónicas
+que afectan visión y motricidad.
+</p>
+
+
+
+<h2>Alcance</h2>
+<p>
+Diseñar desde cero un portal de pacientes accesible (WCAG AAA),
+multi-plataforma (web + mobile),
+con features clave:
+vista de historial médico,
+resultados de labs con explicaciones,
+mensajería con médicos,
+agendamiento de citas,
+y gestión de recetas.
+Todo debía cumplir regulaciones HIPAA
+y ser fácil de usar para población senior.
+</p>
+
+
+
+<h2>Limitaciones</h2>
+<div class="project-warning">
+Regulaciones estrictas HIPAA,
+integración con 14 sistemas hospitalarios distintos,
+necesidad de accesibilidad extrema (AAA),
+y presupuesto limitado para research continuo.
+</div>
+
+
+
+<h2>Proceso</h2>
+
+<ol class="process-list">
+
+<li>
+<strong>Research con población vulnerable</strong>
+<p>
+22 entrevistas con pacientes de 50-70 años.
+Problemas detectados: textos pequeños,
+jerga médica confusa,
+navegación compleja.
+</p>
+</li>
+
+<li>
+<strong>Accessibility audit & guidelines</strong>
+<p>
+Checklist WCAG 2.1 AAA:
+contraste mínimo 7:1,
+botones mínimo 48x48px,
+soporte screen readers,
+navegación por teclado.
+</p>
+</li>
+
+<li>
+<strong>IA & Content strategy</strong>
+<p>
+Trabajo con Clinical Advisor para traducir terminología médica
+a lenguaje simple.
+Arquitectura de información en 3 niveles máximo.
+</p>
+</li>
+
+<li>
+<strong>Prototyping & Testing</strong>
+<p>
+Test con usuarios senior usando Lookback.
+Validación con herramientas automáticas y test manual con NVDA.
+</p>
+</li>
+
+<li>
+<strong>Design handoff & QA</strong>
+<p>
+Guías detalladas para desarrollo:
+semantic HTML,
+ARIA labels,
+focus states.
+QA con auditoría final WAVE.
+</p>
+</li>
+
+</ol>
+
+
+
+<h2>Decisiones clave</h2>
+
+<div class="decision-grid">
+
+<div class="decision-card">
+<h4>Modo simplificado como default</h4>
+<p>
+Interfaz con menos opciones visibles.
+Permitir cambiar a modo avanzado opcionalmente.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Explicaciones en lenguaje simple</h4>
+<p>
+Resultados médicos acompañados de descripciones claras y ejemplos.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Progressive disclosure</h4>
+<p>
+Mostrar información esencial primero.
+Expandir detalles bajo demanda.
+</p>
+</div>
+
+<div class="decision-card">
+<h4>Confirmaciones explícitas</h4>
+<p>
+Cada acción sensible requería confirmación clara en lenguaje humano.
+</p>
+</div>
+
+</div>
+
+
+
+<h2>Solución</h2>
+<p>
+Un portal de pacientes multi-plataforma
+diseñado con accesibilidad como prioridad core.
+Tipografía grande,
+contraste elevado,
+navegación simplificada,
+contenido en lenguaje simple,
+tooltips contextuales,
+y explicaciones médicas claras.
+Incluye modo nocturno,
+ajuste de tamaño de texto,
+y soporte completo de tecnologías asistivas.
+</p>
+
+<div class="project-note">
+Sistema de diseño accesible:
+(1) tokens de contraste AAA,
+(2) escala tipográfica para usuarios senior,
+(3) patrones de confirmación clara,
+(4) focus states visibles,
+(5) jerarquía visual simplificada.
+</div>
+
+
+
+<h2>Resultados</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+<strong>72</strong>
+<span>NPS</span>
+</div>
+
+<div class="result-card">
+<strong>AAA</strong>
+<span>Accesibilidad</span>
+</div>
+
+<div class="result-card">
+<strong>64%</strong>
+<span>Adopción en pacientes mayores</span>
+</div>
+
+<div class="result-card">
+<strong>-38%</strong>
+<span>Reducción de llamadas</span>
+</div>
+
+</div>
+
+
+<p>
+El portal fue celebrado por pacientes y staff médico.
+Los pacientes reportaron sentirse más empoderados
+y con mayor claridad sobre su salud.
+El staff médico redujo dedicación a consultas administrativas,
+permitiendo foco en casos clínicos complejos.
+</p>
+
+
+
+<h2>Aprendizajes</h2>
+<ul>
+<li>Diseñar para accesibilidad mejora la experiencia de todos.</li>
+<li>Contenido es tan importante como UI.</li>
+<li>Usuarios vulnerables requieren research profundo y empático.</li>
+<li>La ansiedad en salud impacta decisiones de diseño.</li>
+</ul>
+
+
+
+<h2>Siguientes pasos</h2>
+<p>
+Integración con wearables,
+notificaciones inteligentes,
+caregiver access,
+y voice interface para pacientes con dificultades motoras.
+</p>
+
+
+<a href="../index.html" class="btn-secondary">← Ver todos los proyectos</a>
+
+</section>
+
+
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <strong>JSRS</strong>
+      <p>Diseñado y desarrollado con atención al detalle</p>
+    </div>
+    <div>
+      <strong>NAVEGACIÓN</strong>
+      <p>Trabajo<br>Sobre mí<br>Contacto</p>
+    </div>
+    <div>
+      <strong>SÍGUEME</strong>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/juan-reyna-sanchez-/" target="_blank" rel="noopener">
+          <span class="material-icons">public</span>LinkedIn
+        </a>
+        <a href="mailto:juansereyna@hotmail.com">
+          <span class="material-icons">email</span>Email
+        </a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">
+          <span class="material-icons">code</span>GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

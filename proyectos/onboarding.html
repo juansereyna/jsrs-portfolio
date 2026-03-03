@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rediseño de onboarding bancario — JSRS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="container-header">
+    <a href="../index.html" class="logo">JSRS</a>
+    <nav>
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <!-- Mobile Menu Navigation -->
+    <nav class="mobile-menu">
+      <a href="../index.html">Trabajo</a>
+      <a href="../sobre-mi.html">Sobre mí</a>
+      <a href="../contacto.html">Contacto</a>
+    </nav>
+    
+    <div class="lang-switch">
+      <span>ES</span>
+      <span>|</span>
+      <span>EN</span>
+    </div>
+    <button class="dark-toggle" aria-label="Toggle Dark Mode"><span class="material-icons">dark_mode</span></button>
+    <button class="menu-toggle" aria-label="Toggle Menu"><span class="material-icons">menu</span></button>
+  </div>
+</header>
+
+<div class="container">
+
+<section class="project-hero">
+
+  <a href="../index.html" class="back-link">← Volver</a>
+
+  <div class="project-header-grid">
+
+    <div>
+      <span class="project-meta">2025 — Research, Diseño, Mobile, B2C</span>
+      <h1>Rediseño de onboarding bancario</h1>
+      <p class="project-subtitle">
+        Reduciendo fricción en la apertura de cuentas digitales
+      </p>
+
+      <div class="project-hero-image gradient-1"></div>
+    </div>
+
+    <aside class="project-summary">
+      <h4>RESUMEN</h4>
+
+      <div class="summary-item">
+        <span>Rol</span>
+        <strong>Lead Product Designer</strong>
+      </div>
+
+      <div class="summary-item">
+        <span>Duración</span>
+        <strong>4 meses</strong>
+      </div>
+
+      <div class="summary-item">
+        <span>Equipo</span>
+        <strong>1 PM, 3 Engineers, 1 Data Analyst</strong>
+      </div>
+
+      <div class="summary-item">
+        <span>Herramientas</span>
+        <strong>Figma · Maze · Mixpanel · Principle</strong>
+      </div>
+
+      <div class="summary-impact">
+        +67% de aumento en tasa de completación
+      </div>
+    </aside>
+
+  </div>
+
+</section>
+
+
+<section class="project-content">
+
+<h2>Contexto</h2>
+<p>
+Una startup fintech B2C enfrentaba altas tasas de abandono durante el proceso de onboarding
+(solo 23% completaban el registro). El flujo tenía 14 pasos, múltiples validaciones manuales,
+y una interfaz confusa que generaba más de 2,000 tickets de soporte al mes relacionados con KYC y verificación de identidad.
+</p>
+
+<h2>Alcance</h2>
+<p>
+Rediseñar el flujo completo de onboarding mobile-first, desde el landing hasta la primera transacción.
+Incluía: investigación de usuarios, análisis de funnels, rediseño de IA/UX, construcción de componentes
+en el design system, y definición de métricas de éxito.
+</p>
+
+<h2>Limitaciones</h2>
+<div class="project-warning">
+Regulaciones bancarias estrictas (KYC/AML), validaciones manuales,
+y necesidad de mantener compatibilidad con sistemas existentes.
+</div>
+
+
+<h2>Proceso</h2>
+
+<ol class="process-list">
+  <li>
+    <strong>Research & Analysis</strong>
+    <p>
+    Realicé 18 entrevistas con usuarios que abandonaron el proceso.
+    Analicé analytics de Mixpanel e identifiqué que el 55% abandonaba en el paso de verificación de identidad.
+    </p>
+  </li>
+
+  <li>
+    <strong>Problem Synthesis</strong>
+    <p>
+    Identifiqué 3 pain points clave: falta de claridad en requisitos, fricción técnica
+    y ausencia de feedback visual durante validaciones.
+    </p>
+  </li>
+
+  <li>
+    <strong>Ideation & Wireframing</strong>
+    <p>
+    Creé propuestas de flujo simplificado reduciendo pasos de 14 a 8.
+    Validé con usuarios mediante prototipos interactivos.
+    </p>
+  </li>
+
+  <li>
+    <strong>UI Design & Prototyping</strong>
+    <p>
+    Diseñé UI con componentes del design system, microanimaciones y estados de carga humanizados.
+    </p>
+  </li>
+
+  <li>
+    <strong>Testing & Iteration</strong>
+    <p>
+    Testeos de usabilidad con Maze y ajustes iterativos antes de handoff.
+    </p>
+  </li>
+</ol>
+
+
+<h2>Decisiones clave</h2>
+
+<div class="decision-grid">
+
+  <div class="decision-card">
+    <h4>Transparencia sobre el “por qué”</h4>
+    <p>Explicar por qué se solicitaban datos sensibles aumentó confianza.</p>
+  </div>
+
+  <div class="decision-card">
+    <h4>Captura de documento guiada</h4>
+    <p>Indicadores visuales redujeron errores en 34%.</p>
+  </div>
+
+  <div class="decision-card">
+    <h4>Progreso visual persistente</h4>
+    <p>Barra de progreso disminuyó abandono.</p>
+  </div>
+
+  <div class="decision-card">
+    <h4>Verificación asíncrona</h4>
+    <p>Permitir avanzar mientras validaciones corrían en segundo plano.</p>
+  </div>
+
+</div>
+
+
+<h2>Resultados</h2>
+
+<div class="results-grid">
+  <div class="result-card"><strong>+67%</strong><span>Tasa de completación</span></div>
+  <div class="result-card"><strong>-52%</strong><span>Tiempo promedio</span></div>
+  <div class="result-card"><strong>-43%</strong><span>Tickets de soporte</span></div>
+  <div class="result-card"><strong>+34 pts</strong><span>NPS del proceso</span></div>
+</div>
+
+<h2>Aprendizajes</h2>
+<ul>
+  <li>La transparencia reduce fricción.</li>
+  <li>Las validaciones técnicas no deben bloquear el progreso.</li>
+  <li>Micro-momentos emocionales importan.</li>
+</ul>
+
+<h2>Siguientes pasos</h2>
+<p>
+Personalización del flujo según perfil de riesgo y A/B tests de microcopys.
+</p>
+
+<a href="../index.html" class="btn-secondary">← Ver todos los proyectos</a>
+
+</section>
+
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <strong>JSRS</strong>
+      <p>Diseñado y desarrollado con atención al detalle</p>
+    </div>
+    <div>
+      <strong>NAVEGACIÓN</strong>
+      <p>Trabajo<br>Sobre mí<br>Contacto</p>
+    </div>
+    <div>
+      <strong>SÍGUEME</strong>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/juan-reyna-sanchez-/" target="_blank" rel="noopener">
+          <span class="material-icons">public</span>LinkedIn
+        </a>
+        <a href="mailto:juansereyna@hotmail.com">
+          <span class="material-icons">email</span>Email
+        </a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">
+          <span class="material-icons">code</span>GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
