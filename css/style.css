@@ -106,7 +106,7 @@ header.dark-mode {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: relative;
+  position: relative; /* needed for the absolute nav centering */
   flex-wrap: nowrap;
 }
 
@@ -120,12 +120,19 @@ header.dark-mode {
   flex-shrink: 0;
 }
 
-nav {
+nav:not(.mobile-menu) {
   display: flex;
   gap: 32px;
   order: 2;
-  flex: 0 0 auto;
+  /* allow the main nav to expand so we can center its links */
+  flex: 1;
+  justify-content: center;
+  /* on wide screens we’ll also absolutely center the nav inside the header container */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
+
 
 nav a {
   text-decoration: none;
@@ -506,6 +513,14 @@ section {
   background: var(--bg-soft);
   padding: 24px;
   border-radius: var(--radius-md);
+
+  /* ensure the summary card stretches to the height of its grid row and
+     distribute its inner blocks so there’s no unsightly blank area at the
+     bottom when the text column is taller */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
 }
 
 .summary-item {
@@ -638,11 +653,20 @@ section {
 }
 
 .contact-card {
-  background: #fff;
+  /* expand to fill column so bars are full width */
+  background: var(--bg-soft);
   padding: 16px 24px;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: var(--radius-sm);
-  max-width: 300px;
+  width: 100%;
+  /* remove max-width limitation */
+}
+
+
+/* make the link‑style card (email etc.) look consistent */
+.email-contact {
+  background: var(--bg-soft);
+  border: none;
 }
 
 .email-contact {
@@ -669,11 +693,36 @@ section {
 .contact-right input,
 .contact-right textarea {
   padding: 12px;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: var(--radius-sm);
   font-size: 16px;
   width: 100%;
+  background: var(--bg-soft);
 }
+
+/* reduce default spacing between form controls to match screenshot */
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+}
+
+/* About page — left align content (was centered) */
+.about-section {
+  text-align: left;
+}
+
+/* Footer bottom small text */
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+  padding-top: 24px;
+  color: var(--muted);
+}
+
 
 .contact-right label {
   font-size: 14px;
@@ -684,6 +733,13 @@ section {
   font-size: 12px;
   color: var(--muted);
   margin-top: 8px;
+}
+
+/* utility */
+.full-width {
+  width: 100%;
+  display: block;
+  text-align: center;
 }
 
 input,
@@ -770,6 +826,57 @@ footer {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 40px;
+}
+
+/* normalize lists inside footer */
+.footer-grid ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-grid ul li {
+  margin-bottom: 8px;
+}
+
+/* Footer visual tweaks: gray links, uppercase headings, icon spacing */
+.footer-grid strong {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+}
+
+.footer-grid a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-grid a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.social-links a svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6px;
 }
 
 /* ========= 14. DARK MODE ========= */

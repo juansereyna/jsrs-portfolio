@@ -3,6 +3,18 @@
 // ===============================
 
 document.addEventListener("DOMContentLoaded", () => {
+  // correct malformed URL added by some dev servers (e.g. Live Server) like
+  // ".../index.html/" which causes a filesystem lookup error.  If we detect
+  // the trailing slash after index.html we redirect back without it so links
+  // stay functional.
+  const p = window.location.pathname;
+  // strip any trailing slash after an .html filename (index.html/ etc.)
+  if (p.match(/\.html\/$/)) {
+    const clean = p.replace(/\.html\/$/, ".html");
+    window.location.replace(clean + window.location.search + window.location.hash);
+    return; // abort init, new load will run again
+  }
+
 
   // ---------------------------
   // 1. NAVBAR ACTIVE STATE
